@@ -17,7 +17,7 @@ Use this repo to test if a network can reach `livekit.winlab.tw`. It runs from a
 - **Test HTTPS**: prints the runner public IP and the HTTP status of `meet.winlab.tw` and `livekit.winlab.tw`.
 - **Join from Chromium**: joins the room with `livekit-client`, on default ICE and on relay-only (TURN).
 - **Send data**: publishes one data channel message after each join.
-- **Probe with Python**: `probe.py` joins with the LiveKit Python SDK and publishes a 440 Hz tone for 15 s.
+- **Probe with Python**: `probe.py` joins with the LiveKit Python SDK 5 times on default ICE and 3 times relay-only, and prints how many succeed.
 
 ## Quick start
 

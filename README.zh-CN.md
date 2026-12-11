@@ -19,7 +19,7 @@
 - **检查 HTTPS**：打印 runner 的公开 IP，以及 `meet.winlab.tw` 和 `livekit.winlab.tw` 的 HTTP 状态。
 - **用 Chromium 加入**：用 `livekit-client` 加入房间，分别走默认 ICE 和仅 relay（TURN）。
 - **发送数据**：每次加入后发送一条 data channel 消息。
-- **用 Python 探测**：`probe.py` 用 LiveKit Python SDK 加入，并发送 15 秒的 440 Hz 音调。
+- **用 Python 探测**：`probe.py` 用 LiveKit Python SDK 加入 8 次（默认 ICE 5 次、仅 relay 3 次），打印成功次数。
 
 ## 快速开始
 
